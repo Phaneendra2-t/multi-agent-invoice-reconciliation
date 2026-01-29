@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "results": [
+    {
+      "invoice": {
+        "file_path": "data/invoices/invoice_001.pdf",
+        "supplier_name": "Alpha Pharma Ingredients",
+        "invoice_number": "INV-001",
+        "po_number": "PO-1001",
+        "invoice_date": "2025-01-10",
+        "currency": "USD",
+        "total_amount": 10250.0,
+        "lines": [
+          {
+            "description": "Paracetamol API 99%",
+            "quantity": 100.0,
+            "unit_price": 45.0,
+            "line_total": 4500.0
+          }
+        ]
+      },
+      "match": {
+        "po_number": "PO-1001",
+        "confidence": 0.82,
+        "candidates": []
+      },
+      "discrepancies": [
+        {
+          "field": "unit_price",
+          "invoice_value": 50.0,
+          "po_value": 45.0,
+          "diff": 5.0,
+          "diff_pct": 11.11,
+          "severity": "high",
+          "line_index": 0
+        }
+      ],
+      "resolution": {
+        "action": "review",
+        "confidence": 0.62,
+        "reason": "Detected high severity price mismatch"
+      },
+      "trace": [
+        {
+          "agent": "document_intelligence",
+          "step": "parsed_invoice",
+          "confidence": 0.78,
+          "details": {}
+        }
+      ]
+    }
+  ]
+}

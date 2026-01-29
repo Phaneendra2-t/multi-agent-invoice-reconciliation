@@ -1,0 +1,13 @@
+{
+  "price_tolerance_pct": 2.0,
+  "quantity_tolerance_pct": 3.0,
+  "total_tolerance_pct": 1.0,
+  "min_doc_confidence": 0.6,
+  "min_match_confidence": 0.65,
+  "escalate_match_confidence": 0.4,
+  "auto_approve_max_severity": "low",
+  "review_severity_threshold": "medium",
+  "escalate_severity_threshold": "high",
+  "enable_human_reviewer": true,
+  "human_reviewer_recheck_tolerance_pct": 1.5
+}
